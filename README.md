@@ -65,7 +65,9 @@ Full instructions in English and Russian are in `POSEIDON.txt` inside the archiv
 
 ## Found a bug?
 
-Open an issue in the **Issues** tab: say what you did, what happened and which launcher you use, and attach `vise.log` from the `mods` folder.
+In the menu open **Other → Help & reset → Copy the report**, then open an issue in the **Issues** tab: say what you did, what happened and which launcher you use, and paste the report.
+
+If the menu does not open at all, attach `POSEIDON.log` and `vise.log` from the `mods` folder instead.
 
 ## Terms
 
